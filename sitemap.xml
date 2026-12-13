@@ -2,69 +2,69 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://store.detoxnews.jp/</loc>
-    <lastmod>2026-09-07</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://store.detoxnews.jp/articles.html</loc>
-    <lastmod>2026-09-07</lastmod>
+    <lastmod>2026-10-10</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://store.detoxnews.jp/request.html</loc>
-    <lastmod>2026-09-08</lastmod>
+    <lastmod>2026-10-10</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://store.detoxnews.jp/articles/sumaho-okiba.html</loc>
-    <lastmod>2026-09-07</lastmod>
+    <lastmod>2026-10-10</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://store.detoxnews.jp/articles/desk-shuchu-kankyo.html</loc>
-    <lastmod>2026-09-07</lastmod>
+    <lastmod>2026-10-10</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://store.detoxnews.jp/articles/ai-kioku.html</loc>
-    <lastmod>2026-09-08</lastmod>
+    <lastmod>2026-10-10</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://store.detoxnews.jp/articles/nemuru-mae-sumaho.html</loc>
-    <lastmod>2026-09-08</lastmod>
+    <lastmod>2026-10-10</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://store.detoxnews.jp/articles/tsuchi-chudan.html</loc>
-    <lastmod>2026-09-08</lastmod>
+    <lastmod>2026-10-10</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://store.detoxnews.jp/privacy.html</loc>
-    <lastmod>2026-09-12</lastmod>
+    <lastmod>2026-11-21</lastmod>
     <priority>0.3</priority>
   </url>
 <!-- catalog:sitemap -->
   <url>
     <loc>https://store.detoxnews.jp/products.html</loc>
-    <lastmod>2026-09-14</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://store.detoxnews.jp/products/off-box.html</loc>
-    <lastmod>2026-09-12</lastmod>
+    <lastmod>2026-11-21</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://store.detoxnews.jp/products/charge-lock-case.html</loc>
-    <lastmod>2026-10-05</lastmod>
+    <lastmod>2026-11-21</lastmod>
     <priority>0.8</priority>
   </url>
 <!-- /catalog:sitemap -->
   <url>
     <loc>https://store.detoxnews.jp/legal/tokushoho.html</loc>
-    <lastmod>2026-09-12</lastmod>
+    <lastmod>2026-11-21</lastmod>
     <priority>0.3</priority>
   </url>
 </urlset>

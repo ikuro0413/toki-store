@@ -2,6 +2,9 @@ RewriteEngine On
 RewriteCond %{HTTPS} off
 RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
 
+# 販売をやめた商品のURLを、いちばん近い現行商品へ転送する
+RewriteRule ^products/lock-case-sos\.html$ https://store.detoxnews.jp/products/charge-lock-case.html [R=301,L]
+
 # 共通ライブラリを直接叩かせない
 <FilesMatch "^_(lib|member)\.php$">
   Require all denied
