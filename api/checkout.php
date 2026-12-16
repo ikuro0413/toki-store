@@ -123,7 +123,7 @@ $params = [
     ],
     'payment_intent_data' => [
         'metadata'    => ['order_id' => $orderId, 'sku' => (string)$p['sku'], 'color' => $color, 'color_name' => $colorName],
-        'description' => ($isPreorder ? 'TOKI STORE 予約 ' : 'TOKI STORE ') . $orderId,
+        'description' => ($isPreorder ? 'offline lab 予約 ' : 'offline lab ') . $orderId,
     ],
 ];
 

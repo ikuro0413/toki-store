@@ -1,6 +1,6 @@
 <?php
 /**
- * TOKI STORE — サーバー側の共通処理
+ * offline lab — サーバー側の共通処理
  *
  * 秘密鍵・商品DB・注文採番・Stripe API呼び出し・ログをここに集める。
  * 設定ファイルと商品DBは公開ディレクトリの外に置く（下の TOKI_PRIVATE_DIR）。

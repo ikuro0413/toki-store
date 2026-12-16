@@ -1,4 +1,4 @@
-/* TOKI STORE — 検索と絞り込み
+/* offline lab — 検索と絞り込み
    ・ヘッダーの検索欄：「アイテムを探す／記事を探す」で送り先を切り替える
    ・製品一覧（data-kfilter="items"）：?q= と ?scene= でカードを絞る
    ・記事一覧（.post-list）：?q= で記事を絞る

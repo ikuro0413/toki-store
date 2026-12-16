@@ -1,4 +1,4 @@
-/* TOKI STORE — キナリノモール型の構成 × DetoxNewsのトンマナを一部継承
+/* offline lab — キナリノモール型の構成 × DetoxNewsのトンマナを一部継承
    キナリノから: 3カラム・細い文字・点線見出し・正方形の商品カード・横スクロール列・アイコンナビ
    DetoxNewsから: 游ゴシック・黄(#ffe600)の目印・オレンジ(#fb8902)の購入ボタン・黒枠丸の「もっと見る」
    全ページで style.css の後に読む。トップと製品一覧（body.k）はこのファイルだけで組む。 */
@@ -28,6 +28,7 @@ body.k{margin:0;font-family:"Yu Gothic Medium","游ゴシック Medium",YuGothic
 .hd a:hover{opacity:1;color:var(--link)}
 .hd__top{display:flex;align-items:center;gap:24px;height:64px}
 .logo{display:flex;flex-direction:column;line-height:1.2}
+.logo img{display:block;height:40px;width:auto}
 .logo b{font-size:20px;letter-spacing:.32em;font-weight:600}
 .logo small{font-size:10px;color:var(--sub);letter-spacing:.08em;margin-top:3px}
 .search{margin:0 0 0 auto;display:flex;align-items:center;gap:14px;font-size:12px;color:var(--sub)}
@@ -153,7 +154,7 @@ body.k{margin:0;font-family:"Yu Gothic Medium","游ゴシック Medium",YuGothic
 @media (max-width:767px){
   .pc-only{display:none!important}
   .hd__top{height:56px;gap:12px}
-  .logo b{font-size:17px}
+  .logo img{height:32px}
   .logo small{display:none}
   .hd__tools{margin-left:auto}
   .hd__tools .sp-search{display:flex}

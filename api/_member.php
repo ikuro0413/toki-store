@@ -1,6 +1,6 @@
 <?php
 /**
- * TOKI STORE — 会員（メールアドレスだけで登録・ログインする）
+ * offline lab — 会員（メールアドレスだけで登録・ログインする）
  *
  * パスワードは持たない。ログインはメールで届く一回きりのリンクで行う。
  * リンクを開けたこと自体が、そのアドレスの持ち主である確認になる。
@@ -164,15 +164,15 @@ function toki_login_token_consume(string $token): string {
 
 /** ログイン用リンクのメールを送る。テストでは TOKI_MAIL_FILE に書き出す */
 function toki_send_login_mail(string $email, string $url): bool {
-    $subject = '【TOKI STORE】ログイン用のリンク';
-    $body = "TOKI STORE をご利用いただきありがとうございます。\n\n"
+    $subject = '【offline lab】ログイン用のリンク';
+    $body = "offline lab をご利用いただきありがとうございます。\n\n"
         . "下のリンクを開くと、会員登録（またはログイン）が完了します。\n"
         . "リンクの有効期限は30分で、一度だけ使えます。\n\n"
         . $url . "\n\n"
         . "このメールに心当たりがない場合は、そのまま削除してください。\n"
         . "リンクを開かなければ、登録やログインは行われません。\n\n"
         . "――――――――――\n"
-        . "TOKI STORE（https://store.detoxnews.jp/）\n"
+        . "offline lab（https://store.detoxnews.jp/）\n"
         . "お問い合わせ: info@detoxnews.jp\n";
 
     $file = getenv('TOKI_MAIL_FILE');
@@ -182,7 +182,7 @@ function toki_send_login_mail(string $email, string $url): bool {
     mb_language('Japanese');
     mb_internal_encoding('UTF-8');
     $from = 'info@detoxnews.jp';
-    $headers = 'From: ' . mb_encode_mimeheader('TOKI STORE') . ' <' . $from . '>' . "\r\n"
+    $headers = 'From: ' . mb_encode_mimeheader('offline lab') . ' <' . $from . '>' . "\r\n"
         . 'Reply-To: ' . $from;
     return mb_send_mail($email, $subject, $body, $headers, '-f' . $from);
 }
