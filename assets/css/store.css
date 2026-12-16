@@ -26,11 +26,11 @@ body.k{margin:0;font-family:"Yu Gothic Medium","游ゴシック Medium",YuGothic
 .hd *{box-sizing:border-box}
 .hd a{color:var(--ink);text-decoration:none}
 .hd a:hover{opacity:1;color:var(--link)}
-.hd__top{display:flex;align-items:center;gap:24px;height:64px}
-.logo{display:flex;flex-direction:column;line-height:1.2}
-.logo img{display:block;height:40px;width:auto}
+.hd__top{display:flex;align-items:center;gap:24px;height:80px}
+.logo{display:flex;flex-direction:column;align-items:flex-start;line-height:1.2}
+.logo img{display:block;flex:none;height:36px;width:auto}
 .logo b{font-size:20px;letter-spacing:.32em;font-weight:600}
-.logo small{font-size:10px;color:var(--sub);letter-spacing:.08em;margin-top:3px}
+.logo small{font-size:10px;color:var(--sub);letter-spacing:.08em;margin-top:5px}
 .search{margin:0 0 0 auto;display:flex;align-items:center;gap:14px;font-size:12px;color:var(--sub)}
 .search label{display:flex;align-items:center;gap:4px;cursor:pointer}
 .search input[type=search]{width:220px;height:32px;border:1px solid var(--dot);border-radius:16px;padding:0 14px;font:inherit;font-size:12px;background:var(--bg-gray);color:var(--ink)}
@@ -153,8 +153,8 @@ body.k{margin:0;font-family:"Yu Gothic Medium","游ゴシック Medium",YuGothic
 /* ===== スマホ ===== */
 @media (max-width:767px){
   .pc-only{display:none!important}
-  .hd__top{height:56px;gap:12px}
-  .logo img{height:32px}
+  .hd__top{height:64px;gap:12px}
+  .logo img{height:30px}
   .logo small{display:none}
   .hd__tools{margin-left:auto}
   .hd__tools .sp-search{display:flex}
