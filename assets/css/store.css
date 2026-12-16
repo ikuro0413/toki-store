@@ -26,8 +26,8 @@ body.k{margin:0;font-family:"Yu Gothic Medium","游ゴシック Medium",YuGothic
 .hd *{box-sizing:border-box}
 .hd a{color:var(--ink);text-decoration:none}
 .hd a:hover{opacity:1;color:var(--link)}
-.hd__top{display:flex;align-items:center;gap:24px;height:80px}
-.logo{display:flex;flex-direction:column;align-items:flex-start;line-height:1.2}
+.hd__top{display:flex;align-items:center;gap:24px;height:88px}
+.logo{display:flex;flex-direction:column;align-items:flex-start;line-height:1.2;margin-bottom:10px}
 .logo img{display:block;flex:none;height:36px;width:auto}
 .logo b{font-size:20px;letter-spacing:.32em;font-weight:600}
 .logo small{font-size:10px;color:var(--sub);letter-spacing:.08em;margin-top:5px}
@@ -155,6 +155,7 @@ body.k{margin:0;font-family:"Yu Gothic Medium","游ゴシック Medium",YuGothic
   .pc-only{display:none!important}
   .hd__top{height:64px;gap:12px}
   .logo img{height:30px}
+  .logo{margin-bottom:8px}
   .logo small{display:none}
   .hd__tools{margin-left:auto}
   .hd__tools .sp-search{display:flex}
