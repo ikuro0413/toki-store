@@ -24,7 +24,7 @@ if ($method === 'GET' && preg_match('#^/v1/checkout/sessions/cs_test_(\d+)$#', $
     $disc = isset($p['discounts']) ? 200 : 0;
     echo json_encode([
         'id' => "cs_test_$n", 'payment_status' => 'paid',
-        'amount_total' => 3180 - $disc,
+        'amount_total' => 3480 - $disc,
         'total_details' => ['amount_discount' => $disc],
         'metadata' => $p['metadata'] ?? [],
         'customer_details' => ['email' => $p['customer_email'] ?? 'guest@example.com', 'name' => 'テスト', 'phone' => '+819000000000',
