@@ -98,13 +98,13 @@ body.k{margin:0;font-family:"Yu Gothic Medium","游ゴシック Medium",YuGothic
 .pre__eta{display:inline-block;font-size:11px;background:var(--bg-gray);padding:4px 8px;margin-top:8px}
 
 /* 場面から探す */
-.scenes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.scenes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .scene{display:flex;flex-direction:column;align-items:center;gap:8px;padding:16px 8px;background:var(--bg-gray);font-size:13px;text-align:center}
 .scene:hover{color:var(--link)}
 .scene .ico{width:28px;height:28px}
 .scene small{font-size:10px;color:var(--sub)}
 
-/* 読みもの */
+/* 記事 */
 .reads{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
 .read__img{aspect-ratio:16/10;background:var(--bg-gray);overflow:hidden}
 .read__img img{width:100%;height:100%;object-fit:cover}
@@ -112,12 +112,6 @@ body.k{margin:0;font-family:"Yu Gothic Medium","游ゴシック Medium",YuGothic
 .read__ttl{font-size:13px;font-weight:400;line-height:1.6;margin-top:4px}
 .read__date{font-size:11px;color:var(--mute);margin-top:4px}
 
-/* 編集部だより */
-.letter{display:grid;grid-template-columns:48px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid var(--bg-gray)}
-.letter__ava{width:48px;height:48px;border-radius:50%;background:var(--marker);display:grid;place-items:center;font-size:12px}
-.letter__from{font-size:11px;color:var(--sub)}
-.letter__ttl{font-size:14px;font-weight:400;margin:4px 0 4px}
-.letter__body{font-size:12px;color:var(--sub)}
 
 /* 右サイド */
 .rbox{background:var(--bg-gray);padding:16px;margin-bottom:24px;font-size:12px}
@@ -172,7 +166,7 @@ body.k{margin:0;font-family:"Yu Gothic Medium","游ゴシック Medium",YuGothic
   .items--row{display:flex;overflow-x:auto;gap:8px;margin-right:-16px;padding-right:16px;scrollbar-width:none}
   .items--row .item{flex:0 0 38%}
   .items{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 8px}
-  .scenes{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .scenes{grid-template-columns:repeat(2,minmax(0,1fr))}
   .reads{grid-template-columns:1fr}
   .read{display:grid;grid-template-columns:112px 1fr;gap:16px}
   .read__cat{margin-top:0}
@@ -216,4 +210,3 @@ body.k{margin:0;font-family:"Yu Gothic Medium","游ゴシック Medium",YuGothic
 .kvid__t{display:block;margin-top:8px;font-size:12px;line-height:1.5}
 .kvid:hover .kvid__img img{opacity:.85}
 @media (max-width:767px){.kvid{flex-basis:128px}}
-.letter__date{margin-left:8px;font-weight:normal;color:var(--mute);font-size:.92em}

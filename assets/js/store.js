@@ -153,7 +153,7 @@
     });
     var msg = document.createElement('p');
     msg.className = 'kfilter-note';
-    msg.textContent = '「' + params.get('q') + '」を含む読みもの：' + n + '件';
+    msg.textContent = '「' + params.get('q') + '」を含む記事：' + n + '件';
     posts.parentNode.insertBefore(msg, posts);
   }
 })();
