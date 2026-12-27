@@ -7,19 +7,6 @@
   var done = document.getElementById('formDone');
   var item = document.getElementById('item');
   var email = document.getElementById('email');
-  var notice = new URLSearchParams(location.search).get('item') === 'off-box';
-  if (notice) {
-    document.title = 'スマホタイムロックケース 販売開始のお知らせ｜offline lab';
-    document.querySelector('.article-title').textContent = 'スマホタイムロックケース 販売開始のお知らせ';
-    document.querySelector('.form-lead').textContent = '販売開始が決まったときに、メールでお知らせします。予約や購入のお申し込みではありません。';
-    item.value = 'スマホタイムロックケースの販売開始のお知らせを希望';
-    item.readOnly = true;
-    email.required = true;
-    document.querySelector('label[for="email"]').innerHTML = 'メールアドレス <span class="req">必須</span>';
-    email.placeholder = '例：mail@example.com';
-    email.previousElementSibling.textContent = '販売開始のお知らせと、このご希望についての確認に使います。';
-    btn.textContent = 'お知らせを申し込む';
-  }
   var buttonText = btn.textContent;
   form.addEventListener('submit', async function (ev) {
     ev.preventDefault();
