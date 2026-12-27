@@ -484,7 +484,7 @@ html[data-theme="dark"] .qa__q::before{color:#141519}
   .form-done{padding:32px 16px}
 }
 
-/* 商品個別ページ（TOKI DIRECT） */
+/* 商品個別ページ */
 .pdp{max-width:860px;margin:24px auto 32px;padding:0 24px;display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start}
 .pdp__media{border:1px solid var(--line);background:var(--bg-gray);aspect-ratio:4/3;display:flex;align-items:center;justify-content:center}
 .pdp__media img{display:block;width:100%;height:100%;object-fit:cover}
